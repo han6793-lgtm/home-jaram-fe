@@ -1,4 +1,5 @@
 import React from 'react';
+import { ThemeToggle } from '@/shared/ui/ThemeToggle';
 import { Link } from 'react-router-dom';
 import { Button } from '@/design-system';
 import { useAuthStore } from '@/shared/auth/auth.store';
@@ -76,6 +77,7 @@ export function Header({ current }) {
               </a>
             );
           })}
+          <ThemeToggle />
           {isAuthenticated ? (
             <Link
               to="/profile"

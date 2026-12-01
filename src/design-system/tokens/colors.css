@@ -69,3 +69,35 @@
 
   --focus-ring:       var(--red-400);
 }
+/* Dark mode */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* 배경 */
+  --paper-50: #342C24;
+  --paper-100: #29231D;
+  --paper-200: #1C1813;
+  --paper-300: #241E19;
+  --paper-400: #383027;
+
+  /* 글자 */
+  --ink-900: #F7F1E5;
+  --ink-800: #EFE6D6;
+  --ink-700: #E0D5C3;
+  --ink-500: #BFB09D;
+  --ink-400: #A99B88;
+  --ink-300: #857766;
+
+  /* 테두리 */
+  --line-strong: #786A5B;
+  --line: #55483A;
+  --line-soft: #40352B;
+
+  /* 브랜드 색상 */
+  --red-50: #3B2220;
+  --red-100: #82433E;
+  --red-600: #FF9B8E;
+
+  --surface-ink: #383027;
+  --text-on-ink: #FCF8F0;
+}
