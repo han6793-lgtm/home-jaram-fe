@@ -61,7 +61,7 @@ export function Pill({ active, onClick, children }) {
         fontWeight: 'var(--w-semibold)',
         padding: '7px 16px',
         borderRadius: 'var(--radius-pill)',
-        background: active ? 'var(--brand)' : 'var(--surface-card)',
+        background: active ? 'var(--brand-fill)' : 'var(--surface-card)',
         color: active ? '#fff' : 'var(--text-muted)',
         border: active ? '1px solid var(--brand)' : '1px solid var(--border-strong)',
       }}

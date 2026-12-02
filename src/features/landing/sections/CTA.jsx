@@ -12,7 +12,7 @@ export function CTA() {
       style={{
         position: 'relative',
         overflow: 'hidden',
-        background: 'var(--brand)',
+        background: 'var(--brand-fill)',
         padding: 'clamp(6rem, 13vw, 11rem) var(--container-pad)',
         textAlign: 'center',
       }}

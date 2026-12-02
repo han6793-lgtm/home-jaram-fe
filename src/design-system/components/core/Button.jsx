@@ -25,7 +25,7 @@ export function Button({
 
   const variants = {
     primary: {
-      background: 'var(--brand)',
+      background: 'var(--brand-fill)',
       color: 'var(--text-on-brand)',
       border: '1.5px solid transparent',
       boxShadow: 'var(--shadow-brand)',
@@ -72,7 +72,7 @@ export function Button({
   const hover = (e, on) => {
     if (disabled) return;
     if (variant === 'primary') {
-      e.currentTarget.style.background = on ? 'var(--brand-hover)' : 'var(--brand)';
+      e.currentTarget.style.background = on ? 'var(--brand-fill-hover)' : 'var(--brand-fill)';
     } else if (variant === 'outline') {
       e.currentTarget.style.background = on ? 'var(--brand-tint)' : 'transparent';
     } else if (variant === 'secondary') {

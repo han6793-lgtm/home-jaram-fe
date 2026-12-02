@@ -6,8 +6,8 @@ import React from 'react';
  */
 export function ConfirmDialog({ title, message, confirmLabel = '확인', cancelLabel = '취소', tone = 'default', onConfirm, onCancel }) {
   const confirmStyle = tone === 'danger'
-    ? { background: 'var(--brand)', color: '#fff', border: '1px solid transparent', boxShadow: 'var(--shadow-brand)' }
-    : { background: 'var(--brand)', color: '#fff', border: '1px solid transparent' };
+    ? { background: 'var(--brand-fill)', color: '#fff', border: '1px solid transparent', boxShadow: 'var(--shadow-brand)' }
+    : { background: 'var(--brand-fill)', color: '#fff', border: '1px solid transparent' };
   return (
     <div
       className="adm-anim-fade"

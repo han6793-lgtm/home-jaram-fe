@@ -73,7 +73,7 @@ export function Sidebar({ onNavigate }) {
       </nav>
 
       <div style={{ marginTop: 'auto', paddingTop: 16, borderTop: '1px solid var(--border-soft, var(--border))', display: 'flex', alignItems: 'center', gap: 10 }}>
-        <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'var(--brand-deep)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14, fontWeight: 'var(--w-bold)', fontFamily: 'var(--font-serif)', flexShrink: 0 }}>
+        <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'var(--brand-seal)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14, fontWeight: 'var(--w-bold)', fontFamily: 'var(--font-serif)', flexShrink: 0 }}>
           {(user?.name || '운').slice(0, 1)}
         </div>
         <div style={{ minWidth: 0 }}>

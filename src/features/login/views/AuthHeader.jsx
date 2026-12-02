@@ -1,4 +1,5 @@
 import React from 'react';
+import { ThemeToggle } from '@/shared/ui/ThemeToggle';
 import { Link } from 'react-router-dom';
 import { jaramMark } from '../login.assets';
 
@@ -45,6 +46,7 @@ export function AuthHeader() {
         >
           Hanyang ERICA · Since 1984
         </span>
+        <ThemeToggle style={{ marginLeft: 'auto' }} />
       </div>
     </header>
   );

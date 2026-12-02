@@ -53,7 +53,7 @@ export function TableToolbar({ schema, q, filters, onSearch, onFilter, onExport,
           Drive로 내보내기
         </button>
         {schema.addLabel && (
-          <button type="button" onClick={onAddRow} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '9px 16px', fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 600, color: '#fff', background: 'var(--brand)', border: '1.5px solid transparent', borderRadius: 8, cursor: 'pointer', boxShadow: 'var(--shadow-brand)' }}>
+          <button type="button" onClick={onAddRow} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '9px 16px', fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 600, color: '#fff', background: 'var(--brand-fill)', border: '1.5px solid transparent', borderRadius: 8, cursor: 'pointer', boxShadow: 'var(--shadow-brand)' }}>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
             {schema.addLabel}
           </button>

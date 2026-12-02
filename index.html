@@ -3,6 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 첫 화면부터 저장된 테마를 적용해 밝은 화면이 깜빡이지 않도록 합니다. -->
+    <script>
+      (() => {
+        let theme = 'system';
+        try { theme = localStorage.getItem('jaram-theme'); } catch {}
+        document.documentElement.dataset.theme =
+          theme === 'light' || theme === 'dark' ? theme :
+            (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      })();
+    </script>
     <title>JARAM · 자람 — 한양대 ERICA 컴퓨터학회</title>
   </head>
   <body>

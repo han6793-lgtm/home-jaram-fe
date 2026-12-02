@@ -51,7 +51,7 @@ export function PersonCard({ person }) {
               letterSpacing: '0.02em',
               padding: '3px 9px',
               borderRadius: 'var(--radius-pill)',
-              background: 'var(--brand-deep)',
+              background: 'var(--brand-seal)',
               color: '#fff',
               whiteSpace: 'nowrap',
             }}

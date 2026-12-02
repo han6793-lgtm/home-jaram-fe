@@ -138,7 +138,7 @@ function actionLabel(kind, row) {
 function actionStyle(kind, pendingDelete) {
   const base = { fontFamily: 'var(--font-sans)', fontWeight: 600, fontSize: 12, padding: '5px 12px', borderRadius: 6, cursor: 'pointer', lineHeight: 1, whiteSpace: 'nowrap' };
   if (kind === 'detail') return { ...base, background: 'transparent', color: 'var(--text-body)', border: '1px solid var(--border-strong)' };
-  if (kind === 'approve') return { ...base, background: 'var(--brand)', color: '#fff', border: '1px solid transparent' };
+  if (kind === 'approve') return { ...base, background: 'var(--brand-fill)', color: '#fff', border: '1px solid transparent' };
   if (kind === 'reject') return { ...base, background: 'transparent', color: 'var(--red-600)', border: '1px solid var(--red-100)' };
   if (pendingDelete) return { ...base, background: 'var(--surface-sunken)', color: 'var(--text-body)', border: '1px solid var(--border-strong)' };
   return { ...base, background: 'transparent', color: 'var(--text-muted)', border: '1px solid var(--border)' };

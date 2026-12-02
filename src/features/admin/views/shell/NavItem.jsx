@@ -32,7 +32,7 @@ export function NavItem({ icon, label, to, active, badge, onNavigate }) {
       {badge > 0 && (
         <span
           style={{
-            marginLeft: 'auto', background: 'var(--brand)', color: '#fff',
+            marginLeft: 'auto', background: 'var(--brand-fill)', color: '#fff',
             fontSize: 11, fontWeight: 'var(--w-bold)', minWidth: 20, height: 20,
             display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
             borderRadius: 999, padding: '0 6px',

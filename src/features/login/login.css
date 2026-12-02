@@ -32,7 +32,7 @@
 }
 
 ::selection {
-  background: var(--brand);
+  background: var(--brand-fill);
   color: #fff;
 }
 

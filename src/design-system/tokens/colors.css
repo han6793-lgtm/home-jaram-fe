@@ -6,6 +6,7 @@
    ============================================================ */
 
 :root {
+  color-scheme: light;
   /* ---- Brand red (the point color) ---- */
   --red-50:  #FCEEEB;
   --red-100: #F8D8D1;
@@ -67,5 +68,36 @@
   --border:           var(--line);
   --border-soft:      var(--line-soft);
 
+  --brand-seal:       var(--red-700);
+  --brand-fill:       var(--red-400);
+  --brand-fill-hover: var(--red-500);
   --focus-ring:       var(--red-400);
+}
+
+/* Dark theme — warm ink surfaces, warm paper text, vermilion accents. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper-50: #342C24;
+  --paper-100: #29231D;
+  --paper-200: #1C1813;
+  --paper-300: #241E19;
+  --paper-400: #383027;
+  --ink-900: #F7F1E5;
+  --ink-800: #EFE6D6;
+  --ink-700: #E0D5C3;
+  --ink-500: #BFB09D;
+  --ink-400: #A99B88;
+  --ink-300: #857766;
+  --line-strong: #786A5B;
+  --line: #55483A;
+  --line-soft: #40352B;
+  --red-50: #3B2220;
+  --red-100: #82433E;
+  --red-600: #FF9B8E;
+  --brand: #FF8A7F;
+  --brand-hover: #FFAEA5;
+  --brand-deep: #FF9B8E;
+  --surface-ink: #383027;
+  --text-on-ink: #FCF8F0;
+  --focus-ring: var(--brand);
 }

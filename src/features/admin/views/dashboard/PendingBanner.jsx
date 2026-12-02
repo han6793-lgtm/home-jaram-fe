@@ -25,7 +25,7 @@ export function PendingBanner({ count = 0, breakdown }) {
       <button
         type="button"
         onClick={() => navigate('/admin/applications')}
-        style={{ background: 'var(--brand)', color: '#fff', border: 'none', borderRadius: 8, padding: '10px 18px', fontFamily: 'var(--font-sans)', fontSize: 14, fontWeight: 600, cursor: 'pointer', whiteSpace: 'nowrap', boxShadow: 'var(--shadow-brand)' }}
+        style={{ background: 'var(--brand-fill)', color: '#fff', border: 'none', borderRadius: 8, padding: '10px 18px', fontFamily: 'var(--font-sans)', fontSize: 14, fontWeight: 600, cursor: 'pointer', whiteSpace: 'nowrap', boxShadow: 'var(--shadow-brand)' }}
       >
         승인하러 가기 →
       </button>

@@ -106,7 +106,7 @@ export function PickerFooter({ onBack, onSubmit, submitLabel, disabled, busy }) 
       <button type="button" onClick={onBack} style={{ padding: '10px 16px', fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 600, color: 'var(--text-body)', background: 'var(--surface-card)', border: '1.5px solid var(--border-strong)', borderRadius: 8, cursor: 'pointer' }}>
         이전
       </button>
-      <button type="button" onClick={onSubmit} disabled={disabled || busy} style={{ padding: '10px 20px', fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 600, color: '#fff', background: 'var(--brand)', border: '1.5px solid transparent', borderRadius: 8, cursor: busy ? 'wait' : 'pointer', opacity: disabled || busy ? 0.6 : 1, boxShadow: 'var(--shadow-brand)' }}>
+      <button type="button" onClick={onSubmit} disabled={disabled || busy} style={{ padding: '10px 20px', fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 600, color: '#fff', background: 'var(--brand-fill)', border: '1.5px solid transparent', borderRadius: 8, cursor: busy ? 'wait' : 'pointer', opacity: disabled || busy ? 0.6 : 1, boxShadow: 'var(--shadow-brand)' }}>
         {submitLabel}
       </button>
     </div>

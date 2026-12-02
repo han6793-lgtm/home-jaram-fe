@@ -8,7 +8,7 @@ export function Tag({ children, tone = 'neutral', size = 'md', style, ...rest })
   const tones = {
     neutral: { background: 'var(--surface-sunken)', color: 'var(--text-muted)', border: '1px solid var(--border)' },
     brand: { background: 'var(--brand-tint)', color: 'var(--red-600)', border: '1px solid var(--red-100)' },
-    seal: { background: 'var(--brand-deep)', color: '#fff', border: '1px solid var(--brand-deep)' },
+    seal: { background: 'var(--brand-seal)', color: '#fff', border: '1px solid var(--brand-seal)' },
     outline: { background: 'transparent', color: 'var(--text-body)', border: '1px solid var(--border-strong)' },
   };
   const sizes = {

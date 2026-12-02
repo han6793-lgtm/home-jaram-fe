@@ -12,7 +12,7 @@ export function Toggle({ on, onClick, disabled = false, label }) {
       disabled={disabled}
       aria-pressed={on}
       aria-label={label}
-      style={{ width: 46, height: 26, borderRadius: 999, background: on ? 'var(--brand)' : 'var(--border-strong)', position: 'relative', cursor: disabled ? 'default' : 'pointer', opacity: disabled ? 0.6 : 1, transition: 'background 200ms', border: 'none', flexShrink: 0, padding: 0 }}
+      style={{ width: 46, height: 26, borderRadius: 999, background: on ? 'var(--brand-fill)' : 'var(--border-strong)', position: 'relative', cursor: disabled ? 'default' : 'pointer', opacity: disabled ? 0.6 : 1, transition: 'background 200ms', border: 'none', flexShrink: 0, padding: 0 }}
     >
       <span style={{ position: 'absolute', top: 3, left: on ? 23 : 3, width: 20, height: 20, borderRadius: '50%', background: '#fff', transition: 'left 200ms', boxShadow: '0 1px 3px rgba(0,0,0,0.25)' }} />
     </button>
